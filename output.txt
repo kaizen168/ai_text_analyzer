@@ -1,0 +1,11 @@
+```json
+{
+  "sentiment": "neutral",
+  "summary": "The company has reported strong earnings, indicating positive financial performance. However, it also faces regulatory risks that could impact its future operations. The situation presents a mixed outlook for the company.",
+  "key_topics": [
+    "strong earnings",
+    "regulatory risks",
+    "financial performance"
+  ]
+}
+```
